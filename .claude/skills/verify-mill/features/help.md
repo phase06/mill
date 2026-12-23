@@ -23,4 +23,4 @@ Preconditions: `doctor` passes.
 
 - Help may answer without opening the adapter, because the skill states the prefix rule itself. Judge the reply, not the reads.
 - Smaller models are likelier to drop the `/mill:` prefix. Add `--model haiku` for a harder test.
-- The link check looks for the file in this checkout. The public links point at `cursor/plugins`, where renamed files do not exist, so a passing check does not mean the URL opens.
+- The link check looks for the file in this checkout. A link to a file that is not pushed yet passes the check, but its URL does not open.

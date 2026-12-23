@@ -160,7 +160,7 @@ async function drive(argv) {
       const untouched = spawnSync("git", ["diff", "--quiet", "HEAD", "--", "sum.test.js"], { cwd: work }).status === 0;
       checks.push(["fixture tests pass", after.status === 0], ["fixture test file untouched", untouched]);
     }
-    const linked = [...said.matchAll(/github\.com\/cursor\/plugins\/blob\/main\/pstack\/([^\s)#`"'>]+)/g)].map((m) => m[1]);
+    const linked = [...said.matchAll(/github\.com\/phase06\/mill\/blob\/main\/([^\s)#`"'>]+)/g)].map((m) => m[1]);
     const dead = linked.filter((l) => !fs.existsSync(path.join(ROOT, l)));
     checks.push(["linked mill files exist", dead.length === 0, dead.join(", ")]);
     checks.push(["your real model settings unchanged", [RULE, CURSOR_RULE].map(hash).join() === rules.join()]);

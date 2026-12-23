@@ -1,5 +1,7 @@
 # mill
 
+mill is a renamed copy of [pstack](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan, with claude code support added. "i" in this readme is Lauren.
+
 i'm [poteto](https://x.com/poteto). i'm not a president or ceo, but i've worked with millions of lines of code at Meta, Netflix, and Cursor. i'm also on the react core team where i help build and maintain react compiler.
 
 there's a growing sense that ai writes too much slop code. i agree. i don't want to ship like a team of twenty slop artists. throughput without quality is not a goal i aspire to. if you want to go fast, go deep first. 
@@ -14,22 +16,22 @@ fork it. improve it. make it yours. PRs are welcome!
 
 ## install
 
+in cursor, clone mill into the local plugins folder, then run **developer: reload window**. to update, run `git pull` in that folder and reload.
+
 ```bash
-/add-plugin pstack
+git clone https://github.com/phase06/mill.git ~/.cursor/plugins/local/mill
 ```
 
 in claude code:
 
 ```bash
-/plugin marketplace add cursor/plugins
-/plugin install pstack@cursor-plugins
+/plugin marketplace add phase06/mill
+/plugin install mill@mill-local
 ```
 
-claude code leaves auto-update off for third-party marketplaces, so mill stays on the version you installed. to turn it on, run `/plugin`, open the **marketplaces** tab, select `cursor-plugins`, and choose **enable auto-update**. to update once by hand, run `claude plugin update pstack@cursor-plugins`.
+claude code leaves auto-update off for third-party marketplaces, so mill stays on the version you installed. to turn it on, run `/plugin`, open the **marketplaces** tab, select `mill-local`, and choose **enable auto-update**. to update once by hand, run `claude plugin update mill@mill-local`.
 
 claude code prefixes plugin commands and agents, so `/niuma-mode` is `/mill:niuma-mode`. the [claude code adapter](./docs/harness/claude-code.md) maps every other cursor name. in claude code, `/mill:setup-mill` writes your model choices to `~/.claude/rules/mill-models.md`, and a step that needs a cursor-only feature, such as bugbot or automations, is skipped with a one-line note.
-
-claude code installs a generated copy of mill, including this readme and the guide, from [`harness/pstack/`](https://github.com/cursor/plugins/tree/main/harness/pstack) at the repository root. after you change mill, run `node scripts/generate-pstack-harness-trees.mjs` from the repository root and commit the result. ci fails while the generated copy is out of date.
 
 ## get started
 

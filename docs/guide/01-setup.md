@@ -1,18 +1,18 @@
 # Set up mill
 
-In this page you install the plugin, pick which models mill uses, and run your first task. Setup is one command plus a short conversation.
+In this page you install the plugin, pick which models mill uses, and run your first task. Setup is a short install plus a short conversation.
 
 ## Install the plugin
 
-In a Cursor chat, run:
+For Cursor, clone mill into the local plugins folder:
 
-```text
-/add-plugin pstack
+```bash
+git clone https://github.com/phase06/mill.git ~/.cursor/plugins/local/mill
 ```
 
-Cursor confirms the plugin is installed.
+Then run **Developer: Reload Window**, open **Customize** in the sidebar, and confirm that mill's skills are listed.
 
-In Claude Code, run `/plugin marketplace add cursor/plugins`, then `/plugin install pstack@cursor-plugins`. Claude Code prefixes plugin commands, so each command in this guide takes a `mill:` prefix there, such as `/mill:setup-mill`, which writes its model rule to `~/.claude/rules/mill-models.md`. The [Claude Code adapter](../harness/claude-code.md) covers the other differences.
+In Claude Code, run `/plugin marketplace add phase06/mill`, then `/plugin install mill@mill-local`. Claude Code prefixes plugin commands, so each command in this guide takes a `mill:` prefix there, such as `/mill:setup-mill`, which writes its model rule to `~/.claude/rules/mill-models.md`. The [Claude Code adapter](../harness/claude-code.md) covers the other differences.
 
 ## Pick your models
 

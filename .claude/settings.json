@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "mill-local": {
+      "source": {
+        "source": "directory",
+        "path": "C:\\projects\\pstack"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "mill@mill-local": true
+  }
+}

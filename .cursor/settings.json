@@ -1,0 +1,5 @@
+{
+	"plugins": {
+		"mill": { "enabled": true }
+	}
+}

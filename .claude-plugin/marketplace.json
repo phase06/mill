@@ -1,0 +1,14 @@
+{
+  "name": "mill-local",
+  "description": "Local copy of the mill plugin, loaded from this folder.",
+  "owner": {
+    "name": "mill"
+  },
+  "plugins": [
+    {
+      "name": "mill",
+      "source": "./",
+      "description": "Rigorous agent workflows that help you write less, but higher quality code."
+    }
+  ]
+}

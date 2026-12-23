@@ -1,0 +1,12 @@
+{
+  "name": "mill",
+  "version": "0.15.51",
+  "description": "Rigorous agent workflows that help you write less, but higher quality code.",
+  "author": {
+    "name": "Lauren Tan"
+  },
+  "license": "MIT",
+  "agents": [
+    "./agents-claude/niuma.md"
+  ]
+}
